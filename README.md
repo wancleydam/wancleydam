@@ -1,10 +1,6 @@
 ## Hi! I'm Wancley Dambrovski
 
-<p>
-  <a href="https://midnightblue-okapi-857018.hostingersite.com/wd.mp4" target="_blank" title="Watch full video with sound">
-    <img src="https://midnightblue-okapi-857018.hostingersite.com/wd-60s.webp" width="540" alt="Wancley Dambrovski Intro" />
-  </a>
-</p>
+<!-- ARRASTE O wd-github.mp4 AQUI PARA MONTAR O PLAYER NATIVO -->
 
 <p>
   <a href="https://midnightblue-okapi-857018.hostingersite.com/wd.mp4" target="_blank" title="Watch my intro video">
