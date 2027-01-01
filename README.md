@@ -1,12 +1,12 @@
 ## Hi! I'm Wancley Dambrovski
 
-<!-- ARRASTE O wd-github.mp4 AQUI PARA MONTAR O PLAYER NATIVO -->
+<details open>
+  <summary><b>▶ Intro Video — Wancley Dambrovski (click to expand/collapse)</b></summary>
+  <br>
 
-<p>
-  <a href="https://midnightblue-okapi-857018.hostingersite.com/wd.mp4" target="_blank" title="Watch my intro video">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&background=0D1117&vCenter=true&width=460&height=48&lines=%E2%96%B6+Watch+my+Intro+Video+(with+sound);%E2%96%B6+Click+here+to+play+presentation" alt="Watch Intro Video" />
-  </a>
-</p>
+https://github.com/user-attachments/assets/c8cf5ef1-fb22-45da-a5f5-e1a0711d8a17
+
+</details>
 
 I'm a **Software Developer**, working scope & demand driven.
 
