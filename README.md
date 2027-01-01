@@ -1,12 +1,6 @@
 ## Hi! I'm Wancley Dambrovski
 
-<details open>
-  <summary><b>▶ Intro Video — Wancley Dambrovski (click to expand/collapse)</b></summary>
-  <br>
-
 https://github.com/user-attachments/assets/c8cf5ef1-fb22-45da-a5f5-e1a0711d8a17
-
-</details>
 
 I'm a **Software Developer**, working scope & demand driven.
 
