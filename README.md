@@ -1,5 +1,11 @@
 ## Hi! I'm Wancley Dambrovski
 
+<p>
+  <a href="https://midnightblue-okapi-857018.hostingersite.com/wd.mp4" target="_blank" title="Watch my intro video">
+    <img src="https://img.shields.io/badge/▶_Watch_Intro_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Intro Video" />
+  </a>
+</p>
+
 I'm a **Software Developer**, working scope & demand driven.
 
 I build complete applications (Web and Mobile) with a focus on predictable deliveries, fixed start and delivery deadlines, and 100% written alignment. Pass the scope, and I deliver the finished application and documentation.
